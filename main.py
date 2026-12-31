@@ -14,4 +14,8 @@ elif pilihan == "perkalian":
     print(perkalian(a, b))
 
 elif pilihan == "bagi":
-    print(bagi(a, b))
+    if b == 0:
+        print("angka 0 gabisa dibagi")
+    else:
+        print(bagi(a, b))
+    
